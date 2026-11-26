@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+  
+}
+
+.navbar {
+    width: 100%;
+    height: 50px;
+    background-color:black;
+    position: sticky;
+    top: 0;
+}
+
+.conteneur-navbar{
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+    height: 100%;
+    color: white;
+}
+
+.logo-conteneur{
+    flex: 1;
+}
+
+.logo{
+    font-size: 50px;
+    color: rgb(148, 14, 14);
+}
+
+.menu-conteneur{
+     flex: 6;
+}
+
+.liste-menu{
+    display: flex;
+    list-style: none;
+}
+
+.liste-menu-item{
+    margin-right: 80px;
+}
+
+.toggle{
+     flex: 2;
+     width: 10px;
+     height: 20px;
+     background-color: white;
+     border-radius: 30px;
+}
+
+.sidebar {
+    width: 60px;
+    height: 100vh;
+    background-color: black;
+    float: left;
+    position: sticky;
+    top: 50px;
+    left: 0;
+}
+
+
+.films {
+    justify-content: center;
+    margin-left: 70px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+
+}
+
+
+
+body {
+    background-color: rgb(98, 22, 22);
+}
+
+.search {
+    justify-content: center;
+    margin-left: 70px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+
+}
