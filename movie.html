@@ -2,28 +2,64 @@
 <html lang="fr">
     <head>
         <meta charset="UTF-8">
-        <title> cinéma - Accueil</title>
+        
+        <title>Recherche - Cinéma</title>
+      <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <header>
-            <div class="logo">
-                <h1>Cinéma</h1>
-            </div>
 
-            <nav>
+    <div class="navbar">
+
+        <div class="conteneur-navbar">
+    
+            <div class="logo-conteneur"><h1 class="logo">MKO</h1></div>
+    
+            <div class="menu-conteneur">
                 <ul class="liste-menu">
                     <li class="liste-menu-item"><a href="index.html">Accueil</a> </li>
                     <li class="liste-menu-item"><a href="movie.html">Films</a></li>
                     <li class="liste-menu-item"><a href="search.html">Recherche</a></li>
                 </ul>
-            </nav>
-        </header>
+            </div>
+    
+            <div class="toggle"></div>
+        
+        </div>
+    
+    </div>
+   
+    <div class="sidebar"></div>
 
+ 
+    <div class="details-film" id="details-film">
 
-        <main>
+    <div class="poster-film">
+        <img id="poster" src="" alt="Affiche du film">
+    </div>
 
-        </main>
-        <footer>
-            
-        </footer>
-    </body>
+    <div class="informations-film">
+
+        <h1 id="titre"></h1>
+
+        <p id="resume"></p>
+
+        <p id="genre"></p>
+
+        <p id="acteurs"></p>
+
+        <p id="note"></p>
+
+        <p id="dvd"></p>
+
+    </div>
+
+</div>
+
+<footer>
+    
+</footer>
+
+<script src="js/movie.js"></script>
+</body>
+
+</html>
