@@ -7,32 +7,53 @@
       <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <header>
-            <h1>Cinéma</h1>
 
-            <NAV>
-                <a href="index.html">Accueil</a>
-                <a href="search.html">Recherche</a>
-            </NAV>
-        </header>
+    <div class="navbar">
 
-        <main>
-            <h2>Recherche un film</h2>
-            <p>découvrire votre film préféré</p>
-            
-            <div class="search-container">
-                <input 
-                type="text" 
-                id="search-input" 
-                placeholder="Rechercher un film...">
-
-                <button 
-                id="search-button">Rechercher</button>
+        <div class="conteneur-navbar">
+    
+            <div class="logo-conteneur"><h1 class="logo">MKO</h1></div>
+    
+            <div class="menu-conteneur">
+                <ul class="liste-menu">
+                    <li class="liste-menu-item"> Accueil</li>
+                    <li class="liste-menu-item">Films</li>
+                    <li class="liste-menu-item">Recherche</li>
+                </ul>
             </div>
+    
+            <div class="toggle"></div>
+        
+        </div>
+    
+    </div>
+   
+    <div class="sidebar"></div>
 
-            <section id="results">
-                <!-- Les films apparaîtront ici -->
-            </section>
-        </main>
-    </body>
+ 
+
+   <div id="recherche-films">
+      
+    <h1>Recherche de films</h1>
+
+    <input
+        type="text"
+        id="recherche"
+        placeholder="Rechercher un film..."
+    >
+
+    <div id="films" class="search"></div>
+
+   
+    <span id="numero-page"></span>
+    
+
+   </div>
+<footer>
+    
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+<script src="search.js"></script>
+</body>
 </html>
