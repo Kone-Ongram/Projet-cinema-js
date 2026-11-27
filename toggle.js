@@ -1,15 +1,6 @@
-const boutonTheme = document.getElementById("bouton-theme");
-
-if (sessionStorage.getItem("theme") === "dark") {
-  document.body.classList.add("dark-theme");
-}
-
+const boutonTheme = document.getElementById("boutonTheme");
+ 
 boutonTheme.addEventListener("click", function () {
-  document.body.classList.toggle("dark-theme");
-
-  if (document.body.classList.contains("dark-theme")) {
-    sessionStorage.setItem("theme", "dark");
-  } else {
-    sessionStorage.setItem("theme", "light");
-  }
+  document.body.classList.toggle("theme-toggle");
 });
+
