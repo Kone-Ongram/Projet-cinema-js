@@ -22,17 +22,18 @@ function rechercherFilms() {
 
             if (data.Response === "True") {
 
-                const resultat = _.take(data.Search, 8);
+                const resultat = _.take(data.Search, 9);
 
                 resultat.forEach(function(film) {
 
                     films.innerHTML += `
                         <div class="film">
 
-                            <img
-                                src="${film.Poster !== "N/A" ? film.Poster : ""}"
-                                alt="${film.Title}"
-                            >
+                      <img
+                     src="${film.Poster !== "N/A" ? film.Poster : "image/poster.jpg"}"
+                     alt="${film.Title}"
+                     onerror="this.onerror=null;this.src='image/poster.jpg';"
+                      >                        
 
                             <h3>${film.Title}</h3>
 
