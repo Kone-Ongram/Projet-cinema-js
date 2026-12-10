@@ -1,4 +1,4 @@
-const apiKey = "8991a0cc";
+import { apiKey } from "../api.js";
 let page = 1;
 
 const films = document.getElementById("films");
@@ -32,7 +32,7 @@ function chargerFilms()  {
                 bouton.disabled = false;
                 bouton.textContent = "Charger plus de films";
 
-                if (page * 10 >= Number(data.totalResults)) {
+                if (page * 9 >= Number(data.totalResults)) {
                     bouton.style.display = "none";
                 }
             } else {

@@ -16,7 +16,7 @@
     align-items: center;
     padding: 0 50px;
     height: 100%;
-    color: white;
+    color: rgb(221, 210, 210);
 }
 
 .logo-conteneur{
@@ -42,7 +42,7 @@
 .liste-menu-item a{
     margin-right: 80px;
     text-decoration: none;
-    color: var(--couleur-texte);
+    color: white;
 
 }
 
