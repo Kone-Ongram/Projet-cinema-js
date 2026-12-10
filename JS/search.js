@@ -31,7 +31,7 @@ function rechercherFilms() {
 
                       <img
                      src="${film.Poster !== "N/A" ? film.Poster : "image/poster.jpg"}"
-                     alt="${film.Title}"
+                    alt="Affiche du film ${film.Title}"
                      onerror="this.onerror=null;this.src='image/poster.jpg';"
                       >                        
 
