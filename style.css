@@ -214,7 +214,7 @@ footer {
     display: block;
     margin: 30px auto;
     padding: 12px 25px;
-    background-color: #e50914;
+    background-color: #84595b;
     color: white;
     border: none;
     border-radius: 8px;
@@ -259,4 +259,64 @@ footer {
     .logo {
         font-size: 30px;
     }
+    
+        .navbar {
+        height: auto;
+        min-height: 60px;
+    }
+
+    .conteneur-navbar {
+        padding: 10px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .menu-conteneur {
+        flex: 1;
+    }
+
+    .liste-menu {
+        padding-left: 0;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .liste-menu-item a {
+        margin-right: 0;
+        font-size: 14px;
+    }
+
+    .films {
+        grid-template-columns: minmax(0, 300px);
+        gap: 25px;
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    .film {
+        width: 100%;
+    }
+
+    .film img {
+        height: 380px;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    #chargerPlus {
+        margin: 25px auto;
+        max-width: 90%;
+    }
+
+    footer {
+        margin-left: 0;
+    }
+
+}
 }

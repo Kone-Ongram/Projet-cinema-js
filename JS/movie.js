@@ -23,7 +23,16 @@ if (!id) {
 
             document.getElementById("titre").textContent = film.Title;
 
-            document.getElementById("poster").src = film.Poster;
+            const poster = document.getElementById("poster");
+
+            poster.src = film.Poster !== "N/A"
+            ? film.Poster
+            : "image/poster.jpg";
+
+            poster.onerror = function () {
+            this.onerror = null;
+            this.src = "image/poster.jpg";
+            };
 
             document.getElementById("resume").textContent = film.Plot;
 
